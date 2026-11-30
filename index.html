@@ -282,6 +282,14 @@ td.cell button.gcell{position:relative}
 .secttl{font:700 20px var(--f-display);text-transform:uppercase;margin:6px 0 0}
 </style>
 </head><body>
+<!-- 30.11.2026: aplikacija je preseljena u AEK platformu; ovde ostaje samo poruka. U platformi (/stab_app/) se ne prikazuje. -->
+<div id="vp-moved" hidden style="position:sticky;top:0;z-index:9999;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 16px;background:#111;color:#F5F4EE;border-bottom:3px solid #FFD100;font:14px/1.4 Arial,sans-serif">
+  <div style="flex:1;min-width:240px"><b style="color:#FFD100;font-size:15px">Video Analysis has moved to the AEK Platform.</b><br>
+    Work you do here stays only on this device and is not saved to the server. If you changed something here after 30 Nov, use <b>Export backup</b> and import it in the platform.</div>
+  <a href="https://platforma.basaric-performance-hub.com/#/video" style="background:#FFD100;color:#111;font-weight:700;text-decoration:none;padding:10px 18px;border-radius:8px;white-space:nowrap">Open in AEK Platform</a>
+</div>
+<script>if(!/\/stab_app\//.test(location.pathname))document.getElementById("vp-moved").hidden=false</script>
+
 
 <div class="wrap">
   <header class="top">
